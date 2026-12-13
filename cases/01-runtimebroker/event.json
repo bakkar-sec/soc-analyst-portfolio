@@ -1,0 +1,14 @@
+{
+  "note": "Selected fields transcribed from one home-lab alert. Identifiers omitted.",
+  "data.win.system.channel": "Security",
+  "data.win.system.eventID": "4688",
+  "data.win.system.systemTime": "2026-12-12T22:52:21.496627700Z",
+  "data.win.eventdata.parentProcessName": "C:\\Windows\\System32\\svchost.exe",
+  "data.win.eventdata.processId": "0x370",
+  "data.win.eventdata.newProcessName": "C:\\Windows\\System32\\RuntimeBroker.exe",
+  "data.win.eventdata.newProcessId": "0x12c4",
+  "data.win.eventdata.tokenElevationType": "%%1938",
+  "data.win.eventdata.mandatoryLabel": "S-1-16-8192",
+  "rule.id": "67027",
+  "rule.level": 3
+}
